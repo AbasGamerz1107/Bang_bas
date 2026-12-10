@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">YDT Scanner</string>
+    <string name="ydt_full_title">Yamaha Diagnostic Tool</string>
+    <string name="ydt_subtitle">FTDI USB K-Line / FI System</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_faults">Faults</string>
+    <string name="nav_actuator">Actuator</string>
+    <string name="nav_adjust">CO / ECU</string>
+    <string name="nav_usb_logs">USB &amp; Logs</string>
+    <string name="status_disconnected">FTDI Disconnected</string>
+    <string name="status_connecting">Initializing K-Line…</string>
+    <string name="status_connected">ECU Connected</string>
+    <string name="status_bench_demo">Bench Simulator Active</string>
+    <string name="action_connect_ftdi">Connect FTDI</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_scan_usb">Scan USB</string>
+    <string name="action_record">Record</string>
+    <string name="action_stop_record">Stop Rec</string>
+    <string name="action_clear_dtc">Erase DTC</string>
+    <string name="action_read_dtc">Read DTC</string>
+</resources>

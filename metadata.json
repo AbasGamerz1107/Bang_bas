@@ -1,0 +1,6 @@
+{
+  "name": "YDT Scanner",
+  "description": "Yamaha YDT diagnostic scanner for Android using FTDI USB-to-K-Line interface with live telemetry, oscilloscope graphs, DTC fault diagnostics, actuator tests, and CO tuning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
